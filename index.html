@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope India Foundation | Empowering Lives</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Hope India 🌱</div>
+        <nav>
+            <ul>
+                <li><a href="#mission">Our Mission</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#volunteer">Volunteer</a></li>
+                <li><a href="#donate" class="btn-donate-nav">Donate Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Make a Difference Today</h1>
+            <p>Join us in providing education, food, and healthcare to underprivileged communities across India.</p>
+            <a href="#donate" class="btn-primary">Start Giving</a>
+        </div>
+    </section>
+
+    <section id="mission" class="container">
+        <h2 class="section-title">Our Mission</h2>
+        <div class="card-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80" alt="Education">
+                <h3>Education for All</h3>
+                <p>Building schools and providing books for rural children.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=500&q=80" alt="Healthcare">
+                <h3>Healthcare Access</h3>
+                <p>Free medical camps and sanitation drives in villages.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=500&q=80" alt="Food">
+                <h3>Zero Hunger</h3>
+                <p>Providing nutritious meals to over 1,000 families daily.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+            <div class="event-list">
+                <div class="event-item">
+                    <div class="date-badge">Nov 15</div>
+                    <div class="event-info">
+                        <h3>Mumbai Beach Clean-up</h3>
+                        <p>Join 200 volunteers to clean Juhu Beach.</p>
+                    </div>
+                </div>
+                <div class="event-item">
+                    <div class="date-badge">Dec 01</div>
+                    <div class="event-info">
+                        <h3>Winter Blanket Drive</h3>
+                        <p>Distributing warmth to the homeless in Delhi.</p>
+                    </div>
+                </div>
+                <div class="event-item">
+                    <div class="date-badge">Dec 10</div>
+                    <div class="event-info">
+                        <h3>Charity Marathon</h3>
+                        <p>Run for a cause! 5km run in Bangalore.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate" class="container">
+        <div class="donate-box">
+            <h2>Support Our Cause</h2>
+            <p>Your contribution changes lives. Choose an amount to donate.</p>
+            
+            <div class="amount-options">
+                <button class="amt-btn" onclick="selectAmount(500)">₹500</button>
+                <button class="amt-btn" onclick="selectAmount(1000)">₹1000</button>
+                <button class="amt-btn" onclick="selectAmount(5000)">₹5000</button>
+            </div>
+
+            <form id="donationForm">
+                <input type="number" id="customAmount" placeholder="Or enter custom amount (₹)" required>
+                <input type="text" id="donorName" placeholder="Your Name" required>
+                <button type="submit" class="btn-primary">Donate Securely</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="volunteer" class="bg-dark">
+        <div class="container center-text">
+            <h2>Become a Volunteer</h2>
+            <p>We need hands and hearts. Sign up to join our next drive.</p>
+            <form id="volunteerForm" class="volunteer-form">
+                <input type="text" id="volName" placeholder="Full Name" required>
+                <input type="email" id="volEmail" placeholder="Email Address" required>
+                <select id="volInterest">
+                    <option value="Teaching">Teaching</option>
+                    <option value="Field Work">Field Work</option>
+                    <option value="Fundraising">Fundraising</option>
+                </select>
+                <button type="submit" class="btn-outline">Join Us</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Hope India Foundation. Registered Non-Profit.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
